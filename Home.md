@@ -30,4 +30,4 @@ Se proyecta trabajar utilizando una metodología Scrum, realizando cinco iteraci
 ---
 
 ##Visual Story Mapping
-![]
+![VSM](https://github.com/cravacuore/tod/blob/develop/docs/vsm.png)
