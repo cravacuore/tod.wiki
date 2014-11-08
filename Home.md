@@ -3,3 +3,4 @@
 * [Trello](https://trello.com/todeis)
     * [Task board](https://trello.com/b/wVVxY3K6/task-board)
     * [Team notes](https://trello.com/b/dfoEbGyX/team-notes)
+* [Travis](https://travis-ci.org/cravacuore/tod)
