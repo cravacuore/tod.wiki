@@ -14,7 +14,7 @@ Dentro del sistema se contempla a grandes rasgos, la creación de conferencias, 
 
 ###Contexto de desarrollo
 
-Se trabajará en un equipo compuesto por: Alvarez Ariel,Perini Javier y Rubini Marcelo.
+Se trabajará en un equipo compuesto por: Cravacuore, Damián; Maidana, Héctor y Cálcena Eugenio.
 Se proyecta trabajar utilizando una metodología Scrum, realizando cinco iteraciones en total, de una semana de duración cada una.
 
 ####Tecnologías a utilizar
@@ -29,3 +29,5 @@ Se proyecta trabajar utilizando una metodología Scrum, realizando cinco iteraci
 
 ---
 
+##Visual Story Mapping
+![VSM](https://github.com/cravacuore/tod/blob/develop/docs/vsm.png)
